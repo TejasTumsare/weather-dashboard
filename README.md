@@ -49,7 +49,7 @@ react, javascript, weather-dashboard, axios, json-server
    npm start
 
 ## Screenshots
-Add screenshots of your working application here.
+![Weather Dashboard](screenshots/weather-dashboard.png)
 
 ## What I Learned
 - Working with React components
