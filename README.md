@@ -4,6 +4,14 @@
 ## Project Overview
 A React-based weather application that allows users to search for cities and view current weather conditions and a 5-day forecast.
 
+## Description:
+
+React-based weather dashboard with city search, current weather, 5-day forecast and favourite cities.
+
+## Topics:
+
+react, javascript, weather-dashboard, axios, json-server
+
 ## Features
 - Search for cities
 - View current weather information
