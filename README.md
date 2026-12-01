@@ -1,67 +1,50 @@
-# Weather-Forecastgit  Dashboard
 
+# Weather Forecast Dashboard
 
-## Overview
--> The Weather Dashboard is a React-based application that allows users to search for cities and view current weather data and a 5-day forecast. Users can also save their favorite cities for quick access.
+## Project Overview
+A React-based weather application that allows users to search for cities and view current weather conditions and a 5-day forecast.
 
 ## Features
-->Search for cities and view current weather and forecast.
-->Save favorite cities for quick access.
-->Toggle between metric and imperial units.
+- Search for cities
+- View current weather information
+- View 5-day weather forecast
+- Save favourite cities
+- Switch between Celsius and Fahrenheit
 
 ## Technologies Used
-->React
-->Axios (for API calls)
-->JSON Server (for local storage of favorite cities)
+- React.js
+- JavaScript
+- Axios
+- JSON Server
+- HTML and CSS
 
+## Installation and Setup
 
-## Getting Started
-->Follow these instructions to set up and run the application locally.
+1. Clone the repository:
 
-## Prerequisites
--> Node.js and npm installed on your machine.
--> An API key from OpenWeatherMap (instructions below).
+   git clone https://github.com/TejasTumsare/weather-dashboard.git
 
-## Installation
+2. Open the project folder:
 
--> Clone the repository:
+   cd weather-dashboard
 
-on terminal/bash : git clone https://github.com/<username>/<repository-name>.git
-on terminal/bash : cd <repository-name>
+3. Install dependencies:
 
+   npm install
 
--> Install the dependencies:
+4. Start JSON Server in one terminal:
 
-on terminal/bash : npm install
+   npm run server
 
-## Setting Up JSON Server
+5. Start the React application in another terminal:
 
--> Install JSON Server globally if you haven't already:
+   npm start
 
-on terminal/bash : npm install -g json-server
+## Screenshots
+Add screenshots of your working application here.
 
-->Start the JSON Server to serve the db.json file
-
-on terminal/bash : json-server --watch db.json --port 5000
-
-## OR
-->npm run server (without JSON server)
-
-## On other terminal start your React application
-
-npm start
-
-
-## How To Obtain API Key from OpenWeatherMap
-
-Go to the OpenWeatherMap website.
-Sign up for an account if you don’t already have one.
-Once logged in, go to the API keys section of your account settings.
-Copy the provided API key.
-Configuring the API Key.
-
-## Usage
--> Use the search bar to enter the name of a city.
--> Click on the Show Weather button to view the current weather and forecast.
--> Click the Add to Favorites button to save your favorite cities.
--> Navigate to the Favorite Cities section to view and remove your saved cities.
+## What I Learned
+- Working with React components
+- Fetching API data using Axios
+- Managing application state
+- Using JSON Server for storing favourite cities
