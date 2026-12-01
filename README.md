@@ -2,57 +2,74 @@
 # Weather Forecast Dashboard
 
 ## Project Overview
-A React-based weather application that allows users to search for cities and view current weather conditions and a 5-day forecast.
 
-## Description:
-
-React-based weather dashboard with city search, current weather, 5-day forecast and favourite cities.
-
-## Topics:
-
-react, javascript, weather-dashboard, axios, json-server
+A React-based weather application that allows users to search for cities, view current weather conditions, and check a 5-day weather forecast.
 
 ## Features
-- Search for cities
-- View current weather information
-- View 5-day weather forecast
-- Save favourite cities
-- Switch between Celsius and Fahrenheit
+
+- Search for cities and view their weather information.
+- Display current temperature and weather conditions.
+- View a 5-day weather forecast.
+- Save and manage favourite cities.
+- Switch between Celsius and Fahrenheit.
 
 ## Technologies Used
+
 - React.js
 - JavaScript
 - Axios
 - JSON Server
-- HTML and CSS
+- HTML5
+- CSS3
 
 ## Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the repository
 
-   git clone https://github.com/TejasTumsare/weather-dashboard.git
+```bash
+git clone https://github.com/TejasTumsare/weather-dashboard.git
+```
 
-2. Open the project folder:
+### 2. Navigate to the project folder
 
-   cd weather-dashboard
+```bash
+cd weather-dashboard
+```
 
-3. Install dependencies:
+### 3. Install dependencies
 
-   npm install
+```bash
+npm install
+```
 
-4. Start JSON Server in one terminal:
+### 4. Start JSON Server
 
-   npm run server
+Open a terminal and run:
 
-5. Start the React application in another terminal:
+```bash
+npm run server
+```
 
-   npm start
+### 5. Start the React application
+
+Open another terminal and run:
+
+```bash
+npm start
+```
+
+The application will run at:
+
+http://localhost:3000
 
 ## Screenshots
-![Weather Dashboard]Weather-dashboard.png)
+
+![Weather Forecast Dashboard](screenshots/weather-dashboard.png)
 
 ## What I Learned
-- Working with React components
-- Fetching API data using Axios
-- Managing application state
-- Using JSON Server for storing favourite cities
+
+- Building applications using React components.
+- Fetching weather data using Axios.
+- Managing application state.
+- Working with JSON Server.
+- Implementing city search and favourite city functionality.
