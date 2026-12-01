@@ -49,8 +49,7 @@ react, javascript, weather-dashboard, axios, json-server
    npm start
 
 ## Screenshots
-![Weather Dashboard](screenshot
-/Screenshot 2026-12-01 153045.png)
+![Weather Dashboard](screenshots/Screenshot%202026-12-01%20153045.png)
 
 ## What I Learned
 - Working with React components
